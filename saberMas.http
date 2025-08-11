@@ -1,0 +1,120 @@
+### Variables de entorno
+@baseUrl = https://localhost:7000
+@contentType = application/json
+
+### 1. Registro de Usuario
+POST {{baseUrl}}/api/auth/registro
+Content-Type: {{contentType}}
+
+{
+  "correoElectronico": "usuario@ejemplo.com",
+  "numeroTelefonico": "+1234567890",
+  "clave": "Password123!"
+}
+
+### 2. Login de Usuario
+# @name login
+POST {{baseUrl}}/api/auth/login
+Content-Type: {{contentType}}
+
+{
+  "correoElectronico": "usuario@ejemplo.com",
+  "clave": "Password123!"
+}
+
+### 3. Obtener Token del Login
+@authToken = {{login.response.body.token}}
+
+### 4. Listar Categorías
+GET {{baseUrl}}/api/categorias
+Authorization: Bearer {{authToken}}
+
+### 5. Obtener Categoría por ID
+GET {{baseUrl}}/api/categorias/1
+Authorization: Bearer {{authToken}}
+
+### 6. Obtener Pregunta Aleatoria por Categoría
+GET {{baseUrl}}/api/preguntas/aleatoria/1
+Authorization: Bearer {{authToken}}
+
+### 7. Obtener Preguntas por Categoría
+GET {{baseUrl}}/api/preguntas/categoria/1
+Authorization: Bearer {{authToken}}
+
+### 8. Crear Nueva Categoría
+POST {{baseUrl}}/api/categorias
+Content-Type: {{contentType}}
+Authorization: Bearer {{authToken}}
+
+{
+  "nombre": "Geografía",
+  "imagenBase64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAv/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCdABmX/9k="
+}
+
+### 9. Crear Nueva Pregunta
+POST {{baseUrl}}/api/preguntas
+Content-Type: {{contentType}}
+Authorization: Bearer {{authToken}}
+
+{
+  "textoPregunta": "¿Cuál es la capital de Francia?",
+  "categoriaId": 1,
+  "respuestas": [
+    {
+      "textoRespuesta": "París",
+      "esCorrecta": true
+    },
+    {
+      "textoRespuesta": "Londres",
+      "esCorrecta": false
+    },
+    {
+      "textoRespuesta": "Berlín",
+      "esCorrecta": false
+    },
+    {
+      "textoRespuesta": "Madrid",
+      "esCorrecta": false
+    }
+  ]
+}
+
+### Ejemplo de respuesta esperada para Login:
+# {
+#   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+#   "usuario": {
+#     "id": 1,
+#     "correoElectronico": "usuario@ejemplo.com",
+#     "numeroTelefonico": "+1234567890",
+#     "fechaCreacion": "2025-01-08T17:45:00.000Z"
+#   }
+# }
+
+### Ejemplo de respuesta esperada para Categorías:
+# [
+#   {
+#     "id": 1,
+#     "nombre": "Historia",
+#     "imagenBase64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQ..."
+#   }
+# ]
+
+### Ejemplo de respuesta esperada para Preguntas:
+# {
+#   "id": 1,
+#   "textoPregunta": "¿En qué año comenzó la Primera Guerra Mundial?",
+#   "categoriaId": 1,
+#   "nombreCategoria": "Historia",
+#   "respuestas": [
+#     {
+#       "id": 1,
+#       "textoRespuesta": "1914",
+#       "esCorrecta": true
+#     },
+#     {
+#       "id": 2,
+#       "textoRespuesta": "1918",
+#       "esCorrecta": false
+#     }
+#   ]
+# }

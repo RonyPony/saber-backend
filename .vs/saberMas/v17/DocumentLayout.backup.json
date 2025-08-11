@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\projects\\saberMasBackend\\saberMas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|c:\\projects\\sabermasbackend\\sabermas\\controllers\\preguntascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|solutionrelative:controllers\\preguntascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|c:\\projects\\sabermasbackend\\sabermas\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|solutionrelative:controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|c:\\projects\\sabermasbackend\\sabermas\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|c:\\projects\\sabermasbackend\\sabermas\\migrations\\20250810215537_948989.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C0211E-3775-48BF-AA83-E36D7464D06B}|saberMas.csproj|solutionrelative:migrations\\20250810215537_948989.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\projects\\saberMasBackend\\saberMas\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\projects\\saberMasBackend\\saberMas\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAApwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:19:03.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PreguntasController.cs",
+              "DocumentMoniker": "C:\\projects\\saberMasBackend\\saberMas\\Controllers\\PreguntasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PreguntasController.cs",
+              "ToolTip": "C:\\projects\\saberMasBackend\\saberMas\\Controllers\\PreguntasController.cs",
+              "RelativeToolTip": "Controllers\\PreguntasController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:15:45.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250810215537_948989.cs",
+              "DocumentMoniker": "C:\\projects\\saberMasBackend\\saberMas\\Migrations\\20250810215537_948989.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250810215537_948989.cs",
+              "ToolTip": "C:\\projects\\saberMasBackend\\saberMas\\Migrations\\20250810215537_948989.cs",
+              "RelativeToolTip": "Migrations\\20250810215537_948989.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:55:38.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\projects\\saberMasBackend\\saberMas\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\projects\\saberMasBackend\\saberMas\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:54:19.302Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
